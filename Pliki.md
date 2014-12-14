@@ -2,8 +2,8 @@ Opis wszystkich plików
 
 ## Współrzędne wierzchołków
 ### X
-rozszerzenie: .x
-Pierwsza linia: h w -- wymiary macierzy
+rozszerzenie: .x\\
+Pierwsza linia: h w -- wymiary macierzy\\
 Kolejne linie: wartości współrzędnej X każdego punktu
 
 ### Y
