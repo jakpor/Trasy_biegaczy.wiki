@@ -1,6 +1,7 @@
 Opis wszystkich plików
 
 ## Współrzędne wierzchołków
+Przeskalowanie do wymiarów okna
 ### X
 rozszerzenie: .x 
 
