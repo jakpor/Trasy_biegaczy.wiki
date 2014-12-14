@@ -1,6 +1,6 @@
 Welcome to the Trasy_biegaczy wiki!
 
-# Projekt programu w pseudokodzie:
+## Projekt programu w pseudokodzie:
 
     /************ Clasa rozwiązania***********/
     class trasa{
@@ -8,6 +8,8 @@ Welcome to the Trasy_biegaczy wiki!
 
     lista wynik;
     // zbior krawędzi dołączonych do rozwiązania
+    wierzchołek wierzcholek_poczatkowy; //czy będzie to zrobione w tej postaci??
+    wierzchołek wierzcholek_koncowy;
     int dlugosc; 
     // ocena trasy wg poszczególnych kryteriów 
     int atrakcyjnosc;
@@ -48,6 +50,8 @@ Welcome to the Trasy_biegaczy wiki!
 	vector<lista> otoczenie (wykluczenie, rozmiar); 
     // wyznacza otoczenie rozwiązania, w kierunku którego chcemy 
     //podążać i wybrać z niego rozwiązanie 
+    bool kryterium_stopu( argumenty do kryt stopu); 
+    // do ustalenia dzialanie tej metody
 	wykluczenie wybor_wykluczenia(kryterium, ...); // ...
 	};
 
@@ -77,3 +81,42 @@ Welcome to the Trasy_biegaczy wiki!
     //podobnie jak w wierzchołku
     }; 
 	struct wykluczenie{}; // ?? niekoneicznie musi być tej postaci
+
+## Postać interfejsu:
+### Wyjście:
+* rozwiązanie 
+* ilość iteracji
+* rozwiązanie startowe/bieżące/ końcowe
+* wartość funkcji celu w iteracjach, ogólnej i/lub składowych 
+* wartość funkcji zadanej
+* wystąpienie złośliwych przypadków ( np. f celu mniejsza od minimalnej ?)
+* ilość popraw/pogorszeń
+
+### Wejście:
+* zadanie długości trasy
+* zadanie wierzchołka poczatkowego/końcowego
+* wybór trasa/cykl
+* zadanie wymaganego profilu trasy
+* zadanie preferecji (np slider do procenta typu nawierzchni)
+* zadanie maks ilosci iteracji (???)
+
+
+## Zagadnienia testowe
+
+# Generacja tras 
+* o rzeczywistym charakterze
+* o charakterystycznych cechach
+* alternatywnych: różniących się od siebie w charakterystyczny sposób
+* posiadających rozwiązanie optmalne
+
+# Badanie przebiegu algorytmu i skuteczności dla:
+* różnych wersji algorytmu
+* różnych charakterów wygenerowanych tras
+* tras z brakiem dopuszczalnych rozwiązań (slepe uliczki/ za małe/ za duze)
+* tras z istniejącym rozwiązaniem optymalnym
+* tras dla algorytmów z różną trasą początkową
+* algorytmów o różnych parametrach (rozmiar otoczenia, kryteria, zasady wykluczeń)
+* różnych danych wejściowych
+
+
+
