@@ -24,15 +24,15 @@ Welcome to the Trasy_biegaczy wiki!
 	trasa(wierzcholek); 
     // tworzenie rozwiązania przechodzącego przez dany wierzchołek
 	trasa(trasa); 
-    // nie wiem czy będzie potrzebna, można stworzyć coś o podobnej konstrukcji do wykorzystania 
-    // przy implementacji wykluczeń
+    // nie wiem czy będzie potrzebna, można stworzyć coś o podobnej konstrukcji  
+    // do wykorzystania przy implementacji wykluczeń
 	lista/trasa rozwizanie_poczatkowe(){ 
     //generowanie rozwiązania począktkowego przy założeniu losowego rozwiązania
 	wierzcholek= rand();
 	trasa::trasa(wiercholek)
 
-    // inna wersja rozważa wywołanie tej funkcji z argumentem mówiącym czy generujemy randomową trasę, 
-    //czy trasę minimalną
+    // inna wersja rozważa wywołanie tej funkcji z argumentem mówiącym  
+    //czy generujemy randomową trasę, czy trasę minimalną
 
 	lista/trasa dijkstra(wierzchołek_poczatkowy); 
     // uzywana w kontruktorze
@@ -57,7 +57,7 @@ Welcome to the Trasy_biegaczy wiki!
 	int ilosc_wierzcholkow;
 	// do pol mozna równiez zaliczyc  liste krawedzi, macierz wspołrzednych  
 	// Metody
-	// byc moze Niektóre z metod wyzej mogą lepiej współpracować będą w tej strukturze,
+	// byc moze niektore z metod wyzej będą lepiej pasować tutaj,
 	// ...
 
 	};
