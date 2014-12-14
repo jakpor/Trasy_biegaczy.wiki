@@ -103,13 +103,13 @@ Welcome to the Trasy_biegaczy wiki!
 
 ## Zagadnienia testowe
 
-# Generacja tras 
+### Generacja tras 
 * o rzeczywistym charakterze
 * o charakterystycznych cechach
 * alternatywnych: różniących się od siebie w charakterystyczny sposób
 * posiadających rozwiązanie optmalne
 
-# Badanie przebiegu algorytmu i skuteczności dla:
+### Badanie przebiegu algorytmu i skuteczności dla:
 * różnych wersji algorytmu
 * różnych charakterów wygenerowanych tras
 * tras z brakiem dopuszczalnych rozwiązań (slepe uliczki/ za małe/ za duze)
