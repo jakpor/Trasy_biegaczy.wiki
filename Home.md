@@ -53,7 +53,7 @@ Welcome to the Trasy_biegaczy wiki!
 
 	
 	Inne struktury:
-/************ Klasa mapy grafu ************/
+    /************ Klasa mapy grafu ************/
 	class Mapa{
 	// Pola
 	matrix<vector<int>> graf;
