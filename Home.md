@@ -2,8 +2,10 @@ Welcome to the Trasy_biegaczy wiki!
 
 # Projekt programu w pseudokodzie:
 
+/************ Clasa rozwiązania***********/
     class trasa{
-    // Pola:
+/************ Pola ************/
+
     lista wynik;
     // zbior krawędzi dołączonych do rozwiązania
     int dlugosc; 
@@ -18,7 +20,7 @@ Welcome to the Trasy_biegaczy wiki!
     // enum umożliwiający słowne wybieranie ocenianego 
     // kryterium w metodach
 
-    // Metody
+/************ Metody ************/
 	trasa(); 
     // tworzenie pustego rozwiązania 
 	trasa(wierzcholek); 
@@ -51,6 +53,7 @@ Welcome to the Trasy_biegaczy wiki!
 
 	
 	Inne struktury:
+/************ Klasa mapy grafu ************/
 	class Mapa{
 	// Pola
 	matrix<vector<int>> graf;
@@ -62,9 +65,15 @@ Welcome to the Trasy_biegaczy wiki!
 
 	};
 	
-	struct wierzcholek{
+	struct wierzcholek{ 
+    // wspolrzedne
+    // numer
+    // krawedzie\wierzcholki sasiednie
+    // status jakis
 	
 	};
 	
-	struct krawedz{};
+	struct krawedz{
+    //podobnie jak w wierzchołku
+    }; 
 	struct wykluczenie{}; // ?? niekoneicznie musi być tej postaci
