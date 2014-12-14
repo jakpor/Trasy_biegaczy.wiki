@@ -1,8 +1,8 @@
 Welcome to the Trasy_biegaczy wiki!
 
-Projekt programu w pseudokodzie:
+# Projekt programu w pseudokodzie:
 
-'class trasa{
+> class trasa{
 // Pola:
 lista wynik;  // zbior krawędzi dołączonych do rozwiązania
 int dlugosc; // ocena trasy wg poszczególnych kryteriów 
@@ -56,4 +56,4 @@ struct wierzcholek{
 };
 
 struct krawedz{};
-struct wykluczenie{}; // ?? niekoneicznie musi być tej postaci'
+struct wykluczenie{}; // ?? niekoneicznie musi być tej postaci
