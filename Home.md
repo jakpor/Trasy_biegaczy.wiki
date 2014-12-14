@@ -2,12 +2,12 @@ Welcome to the Trasy_biegaczy wiki!
 
 # Projekt programu w pseudokodzie:
 
-> class trasa{
-// Pola:
-lista wynik;  // zbior krawędzi dołączonych do rozwiązania
-int dlugosc; // ocena trasy wg poszczególnych kryteriów 
-int atrakcyjnosc;
-int profil;
+    class trasa{
+    // Pola:
+    lista wynik;  // zbior krawędzi dołączonych do rozwiązania
+    int dlugosc; // ocena trasy wg poszczególnych kryteriów 
+    int atrakcyjnosc;
+    int profil;
 ...
 int funkcja_celu; // ocena wg kryteriów zbiorowych
 vector<??> wykluczenia // krótko, średnio i długoterminowe
