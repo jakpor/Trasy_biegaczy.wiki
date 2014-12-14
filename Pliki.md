@@ -2,19 +2,10 @@ Opis wszystkich plików
 
 ## Współrzędne wierzchołków
 Przeskalowanie do wymiarów okna
-### X
-rozszerzenie: .x 
+rozszerzenie: .x y
+Pierwsza linia: h*w -- liczba wierzcholkow
 
-Pierwsza linia: h w -- wymiary macierzy
-
-Kolejne linie: wartości współrzędnej X każdego punktu
-
-### Y
-rozszerzenie: .y
-
-Pierwsza linia: h w -- wymiary macierzy
-
-Kolejne linie: wartości współrzędnej Y każdego punktu
+Kolejne linie: wartości współrzędnej X Y każdego punktu
 
 ## Krawędzie
 rozszerzenie: .kr
