@@ -2,9 +2,9 @@ Welcome to the Trasy_biegaczy wiki!
 
 # Projekt programu w pseudokodzie:
 
-/************ Clasa rozwiązania***********/
+    /************ Clasa rozwiązania***********/
     class trasa{
-/************ Pola ************/
+    /************ Pola ************/
 
     lista wynik;
     // zbior krawędzi dołączonych do rozwiązania
@@ -20,7 +20,7 @@ Welcome to the Trasy_biegaczy wiki!
     // enum umożliwiający słowne wybieranie ocenianego 
     // kryterium w metodach
 
-/************ Metody ************/
+    /************ Metody ************/
 	trasa(); 
     // tworzenie pustego rozwiązania 
 	trasa(wierzcholek); 
